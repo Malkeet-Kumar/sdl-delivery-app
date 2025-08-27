@@ -3,10 +3,37 @@
   "compilerOptions": {
     "strict": true,
     "jsx": "react-jsx",
-
+    "types": [
+      "nativewind/types",
+      "react",
+      "react-native",
+    ],
     "baseUrl": ".",
     "paths": {
-      "~/*": ["src/*"]
+      "@components/*": [
+        "src/components/*"
+      ],
+      "@hooks/*": [
+        "src/hooks/*"
+      ],
+      "@constants/*": [
+        "src/constants/*"
+      ],
+      "@ui/*": [
+        "src/components/ui"
+      ],
+      "@assets/*": [
+        "assets/*"
+      ],
+      "@utils/*": [
+        "src/utils/*"
+      ],
+      "@context/*": [
+        "src/context/*"
+      ],
+      "@types": [
+        "src/types/index"
+      ]
     }
   }
 }
